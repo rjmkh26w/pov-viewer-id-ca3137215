@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pov-viewer-id-ca3137215.vercel.app/sitemap.xml
